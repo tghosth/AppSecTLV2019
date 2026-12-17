@@ -10,7 +10,7 @@ imageposition: center 33%
 Target Conferences is offering special post conference tours.
 Optional, tailor-made, private car tours can be arranged upon request.
 
-[CLICK HERE](https://knasim.herokuapp.com/owasp2019/register) TO BOOK TOURS OF ISRAEL
+**Bookings for the 2019 conference are closed.**
 
 </section>
 

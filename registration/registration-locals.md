@@ -2,7 +2,7 @@
 title: Registration For Locals
 ---
 
-<a class="registerbutton" href="https://knasim.herokuapp.com/owasp2019/Locals/register">Register now</a>
+**Registration for Global AppSec Tel Aviv 2019 is closed.**
 
 *If you are an international visitor, please use the
 [registration page for international visitors](/registration/registration-international).*
@@ -104,5 +104,3 @@ There are several registration options:
 *	Vendor discounts are available, email Kelly for details.
 *	Tickets / Conference Registration and Training Registration are nonrefundable and nontransferable.
 * OWASP is not responsible for any additional foreign transaction fees related to the processing of the registration.
-
-<a class="registerbutton" href="https://knasim.herokuapp.com/owasp2019/Locals/register">Register now</a>
