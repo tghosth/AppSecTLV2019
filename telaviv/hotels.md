@@ -10,9 +10,9 @@ imageposition: center top
 recommend that you book your rooms as early as possible** 
 Rooms will be confirmed on a first come, first served basis.
 
-Target Conferences is the official travel agent for the Conference and are offering special reduced rates for accommodation at the conference venue and neighboring hotels.
+Target Conferences is the official travel agent for the Conference and are offering special reduced rates for accommodation at the conference venue and neighboring hotels. Please book your hotel using the same online form as registering for the conference.
 
-**Bookings for the 2019 conference are closed.**
+[CLICK HERE](https://knasim.herokuapp.com/owasp2019/register) TO BOOK YOUR ACCOMMODATION
 
 ### Intercontinental David Tel Aviv Hotel (Conference Venue)
 Kaufmann St 12, Tel Aviv-Yafo, 61501

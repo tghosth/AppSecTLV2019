@@ -2,7 +2,7 @@
   sponsors:
   - logo: synopsys_color.jpg
     name: Synopsys
-    url:  https://www.synopsys.com/
+    url:  https://www.synopsys.com/software
   - logo: checkmarx.svg
     name: Checkmarx
     url:  https://www.checkmarx.com/
@@ -20,7 +20,7 @@
     url:  https://www.accenture.com/us-en
   - logo: hck_appscan.png
     name: HCL AppScan
-    url:  https://www.hcl-software.com/appscan
+    url:  https://www.hcltech.com/products-and-platforms/appscan-standard
   - logo: veracode.svg
     name: Veracode
     url:  https://www.veracode.com/

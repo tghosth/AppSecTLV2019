@@ -2,7 +2,7 @@
 title: Registration for international visitors
 ---
 
-**Registration for Global AppSec Tel Aviv 2019 is closed.**
+<a class="registerbutton" href="https://knasim.herokuapp.com/owasp2019/register">Register now</a>
 
 *If you are a local visitor please use the [registration page for locals](/registration/registration-locals).*
 
@@ -107,3 +107,5 @@ There are several registration options:
 
 *OWASP is not responsible for any additional foreign transaction fees related to the processing of the registration.
 Participants from Israel will be charged in Shekels plus 17% VAT according to the rate of exchange on the day of payment.*
+
+<a class="registerbutton" href="https://knasim.herokuapp.com/owasp2019/register">Register now</a>
